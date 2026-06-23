@@ -1,0 +1,5 @@
+venv/
+*.pkl
+*.csv
+__pycache__/
+known_faces/
