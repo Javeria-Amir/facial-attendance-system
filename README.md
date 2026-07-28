@@ -1,6 +1,7 @@
 # Facial Attendance System
 
 An individual project that automates attendance tracking using real-time facial recognition.
+<img width="1092" height="677" alt="image" src="https://github.com/user-attachments/assets/e250529d-e3e9-4642-a4d8-b1d968f82884" />
 
 ---
 
