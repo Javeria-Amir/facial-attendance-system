@@ -2,7 +2,7 @@ import cv2
 import os
 
 # ── Change this to the student's name ──
-student_name = "Javeria"
+student_name = "Zain"
 
 # Create folder for this student
 save_path = f"known_faces/{student_name}"
